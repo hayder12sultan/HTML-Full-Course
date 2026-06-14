@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Images — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    img, picture img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <h1>Responsive Images</h1>
+
+  <h2>picture Element (Art Direction)</h2>
+  <p>Resize your browser — the same placeholder is used here; in production you'd serve different crops.</p>
+  <picture>
+    <source media="(max-width: 600px)" srcset="../../assets/images/placeholder.svg">
+    <source media="(max-width: 1024px)" srcset="../../assets/images/placeholder.svg">
+    <img
+      src="../../assets/images/placeholder.svg"
+      alt="Responsive hero image that adapts to screen size"
+      width="800"
+      height="500"
+    >
+  </picture>
+
+  <h2>Lazy Loading</h2>
+  <p>Images below the fold can use <code>loading="lazy"</code>:</p>
+  <img
+    src="../../assets/images/placeholder.svg"
+    alt="Lazy-loaded placeholder image"
+    width="400"
+    height="250"
+    loading="lazy"
+  >
+</body>
+</html>

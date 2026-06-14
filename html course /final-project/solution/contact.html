@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Jane Doe for collaboration, freelance work, or questions.">
+  <title>Contact — Jane Doe</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Jane Doe</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <h1>Contact Me</h1>
+      <p>Have a project in mind or just want to say hello? Fill out the form below or reach out directly.</p>
+
+      <section aria-labelledby="contact-info-heading">
+        <h2 id="contact-info-heading">Direct Contact</h2>
+        <address>
+          Email: <a href="mailto:jane@example.com">jane@example.com</a><br>
+          Phone: <a href="tel:+14155551234">(415) 555-1234</a><br>
+          Location: San Francisco, CA
+        </address>
+      </section>
+
+      <section aria-labelledby="form-heading">
+        <h2 id="form-heading">Send a Message</h2>
+
+        <form action="#" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required minlength="10" maxlength="1000"></textarea>
+
+          <button type="submit">Send message</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Jane Doe. All rights reserved.</p>
+      <ul class="social-links">
+        <li><a href="https://github.com/janedoe" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/janedoe" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:jane@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

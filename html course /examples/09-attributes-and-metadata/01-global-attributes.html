@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Attributes — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    .highlight { background: #fef3c7; padding: 0.5rem; border-radius: 4px; }
+    .card { border: 1px solid #d1d5db; padding: 1rem; border-radius: 8px; margin: 1rem 0; }
+    .card.active { border-color: #2563eb; background: #eff6ff; }
+  </style>
+</head>
+<body>
+  <h1 id="page-top">Global Attributes Demo</h1>
+
+  <h2>id Attribute</h2>
+  <p>This paragraph has <code>id="intro"</code> for unique targeting.</p>
+  <p id="intro" class="highlight">I am the intro paragraph (id="intro").</p>
+  <p><a href="#page-top">Jump back to top</a> using an anchor link.</p>
+
+  <h2>class Attribute</h2>
+  <div class="card">Card 1 — class="card"</div>
+  <div class="card active">Card 2 — class="card active" (multiple classes)</div>
+
+  <h2>data-* Attributes</h2>
+  <button type="button" data-product-id="SKU-001" data-price="29.99" data-in-stock="true">
+    Add to cart (inspect data-* in DevTools)
+  </button>
+
+  <h2>hidden Attribute</h2>
+  <p>The next paragraph is hidden:</p>
+  <p hidden>This content is hidden with the hidden attribute.</p>
+
+  <h2>lang Attribute</h2>
+  <p>Hello in French: <span lang="fr">Bonjour</span></p>
+</body>
+</html>

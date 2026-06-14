@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e5e7eb"/>
+  <rect x="300" y="175" width="200" height="150" rx="8" fill="#9ca3af"/>
+  <circle cx="350" cy="220" r="20" fill="#6b7280"/>
+  <polygon points="300,325 380,240 460,280 540,200 700,325" fill="#6b7280"/>
+  <text x="400" y="420" font-family="system-ui,sans-serif" font-size="18" fill="#6b7280" text-anchor="middle">Placeholder Image</text>
+</svg>

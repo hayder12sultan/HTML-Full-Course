@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Landmarks — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    header, nav, main, aside, footer { padding: 1rem; margin: 0.5rem 0; border-radius: 8px; }
+    header { background: #dbeafe; }
+    nav { background: #e0e7ff; }
+    main { background: #f0fdf4; min-height: 200px; }
+    aside { background: #fef3c7; }
+    footer { background: #f3f4f6; }
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; margin: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <p><strong>Site Header</strong> — logo, site title</p>
+  </header>
+
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Main Content Area</h1>
+    <p>There should be only one <code>&lt;main&gt;</code> per page. It contains the primary unique content.</p>
+  </main>
+
+  <aside>
+    <h2>Sidebar</h2>
+    <p>Related links, ads, or supplementary content goes in <code>&lt;aside&gt;</code>.</p>
+  </aside>
+
+  <footer>
+    <p>&copy; 2025 Example Site — Footer content</p>
+  </footer>
+</body>
+</html>

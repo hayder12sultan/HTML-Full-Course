@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Table — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+</head>
+<body>
+  <h1>Accessible Data Table</h1>
+
+  <table>
+    <caption>Monthly Sales — Q1 2025</caption>
+    <thead>
+      <tr>
+        <th scope="col">Month</th>
+        <th scope="col">Revenue</th>
+        <th scope="col">Units Sold</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">January</th>
+        <td>$12,400</td>
+        <td>310</td>
+      </tr>
+      <tr>
+        <th scope="row">February</th>
+        <td>$15,200</td>
+        <td>380</td>
+      </tr>
+      <tr>
+        <th scope="row">March</th>
+        <td>$18,900</td>
+        <td>472</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <th scope="row">Total</th>
+        <td colspan="2">$46,500 — 1,162 units</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+    .gallery img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <h1>Image Gallery</h1>
+  <p>A simple gallery using <code>&lt;figure&gt;</code> elements:</p>
+
+  <div class="gallery">
+    <figure>
+      <img src="../../assets/images/placeholder.svg" alt="Project screenshot: landing page design" width="400" height="250">
+      <figcaption>Landing Page</figcaption>
+    </figure>
+    <figure>
+      <img src="../../assets/images/placeholder.svg" alt="Project screenshot: dashboard interface" width="400" height="250">
+      <figcaption>Dashboard UI</figcaption>
+    </figure>
+    <figure>
+      <img src="../../assets/images/placeholder.svg" alt="Project screenshot: mobile app layout" width="400" height="250">
+      <figcaption>Mobile App</figcaption>
+    </figure>
+  </div>
+</body>
+</html>

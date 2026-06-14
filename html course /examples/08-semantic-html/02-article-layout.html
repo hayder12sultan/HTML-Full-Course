@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Layout — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    .layout { display: grid; grid-template-columns: 1fr 280px; gap: 2rem; }
+    @media (max-width: 700px) { .layout { grid-template-columns: 1fr; } }
+    aside { background: #f3f4f6; padding: 1rem; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <article>
+      <header>
+        <h1>Understanding Semantic HTML</h1>
+        <p>By Jane Doe · <time datetime="2025-05-15">May 15, 2025</time></p>
+      </header>
+
+      <section>
+        <h2>What Makes HTML Semantic?</h2>
+        <p>Semantic elements describe meaning, not appearance.</p>
+      </section>
+
+      <section>
+        <h2>Common Semantic Elements</h2>
+        <ul>
+          <li><code>&lt;article&gt;</code> — self-contained content</li>
+          <li><code>&lt;section&gt;</code> — thematic grouping</li>
+          <li><code>&lt;aside&gt;</code> — tangential content</li>
+        </ul>
+      </section>
+
+      <footer>
+        <p>Tags: HTML, Accessibility, Web Standards</p>
+      </footer>
+    </article>
+
+    <aside>
+      <h2>Related Reading</h2>
+      <ul>
+        <li><a href="#">Accessibility basics</a></li>
+        <li><a href="#">SEO for developers</a></li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>

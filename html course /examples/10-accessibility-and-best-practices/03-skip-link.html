@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skip Link Demo — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+    .long-nav { margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Main" class="long-nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Skip Link Demonstration</h1>
+    <p><strong>Try this:</strong> Press <kbd>Tab</kbd> when the page loads. The "Skip to main content" link appears, letting keyboard users bypass repetitive navigation.</p>
+    <p>Skip links are a WCAG best practice and take seconds to implement.</p>
+  </main>
+</body>
+</html>

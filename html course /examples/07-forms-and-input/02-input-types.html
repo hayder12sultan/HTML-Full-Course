@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Types — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    .field { margin-bottom: 1rem; }
+    label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
+    input, select, textarea { padding: 0.4rem; }
+  </style>
+</head>
+<body>
+  <h1>HTML Input Types</h1>
+
+  <form action="#" method="get">
+    <div class="field">
+      <label for="text">Text</label>
+      <input type="text" id="text" name="text" placeholder="Enter text">
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password">
+    </div>
+
+    <div class="field">
+      <label for="tel">Phone</label>
+      <input type="tel" id="tel" name="tel">
+    </div>
+
+    <div class="field">
+      <label for="url">URL</label>
+      <input type="url" id="url" name="url" placeholder="https://">
+    </div>
+
+    <div class="field">
+      <label for="number">Number</label>
+      <input type="number" id="number" name="number" min="0" max="100">
+    </div>
+
+    <div class="field">
+      <label for="date">Date</label>
+      <input type="date" id="date" name="date">
+    </div>
+
+    <div class="field">
+      <label for="color">Color</label>
+      <input type="color" id="color" name="color" value="#2563eb">
+    </div>
+
+    <div class="field">
+      <label for="file">File</label>
+      <input type="file" id="file" name="file">
+    </div>
+
+    <div class="field">
+      <label for="country">Select</label>
+      <select id="country" name="country">
+        <option value="">— Select —</option>
+        <option value="us">United States</option>
+        <option value="uk">United Kingdom</option>
+      </select>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Menu — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
+    nav a[aria-current="page"] { font-weight: bold; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <p><strong>DevPortfolio</strong></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#" aria-current="page">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Welcome to DevPortfolio</h1>
+    <p>This example shows a semantic navigation pattern used across professional websites.</p>
+
+    <h2>Navigation Best Practices</h2>
+    <ul>
+      <li>Wrap links in <code>&lt;nav&gt;</code> with <code>aria-label</code></li>
+      <li>Use a list (<code>&lt;ul&gt;</code>) for nav items</li>
+      <li>Mark the current page with <code>aria-current="page"</code></li>
+      <li>Keep navigation consistent on every page</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p><a href="#">Back to course examples</a></p>
+  </footer>
+</body>
+</html>

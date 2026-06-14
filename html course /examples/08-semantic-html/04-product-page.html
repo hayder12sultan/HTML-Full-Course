@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page — HTML Course</title>
+  <link rel="stylesheet" href="../../assets/css/course-styles.css">
+  <style>
+    .product { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    @media (max-width: 600px) { .product { grid-template-columns: 1fr; } }
+    .product img { max-width: 100%; }
+  </style>
+</head>
+<body>
+  <header>
+    <p><strong>TechStore</strong></p>
+    <nav aria-label="Shop">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="product">
+      <figure>
+        <img src="../../assets/images/placeholder.svg" alt="Wireless headphones in matte black finish" width="500" height="312">
+        <figcaption>ProSound X1 Wireless Headphones</figcaption>
+      </figure>
+
+      <section>
+        <h1>ProSound X1 Wireless Headphones</h1>
+        <p><strong>$149.99</strong></p>
+        <p>Premium noise-cancelling headphones with 30-hour battery life and studio-quality sound.</p>
+
+        <h2>Features</h2>
+        <ul>
+          <li>Active noise cancellation</li>
+          <li>Bluetooth 5.3</li>
+          <li>USB-C fast charging</li>
+          <li>Foldable design</li>
+        </ul>
+
+        <form action="#" method="get">
+          <label for="qty">Quantity</label>
+          <input type="number" id="qty" name="qty" value="1" min="1" max="10">
+          <button type="submit">Add to cart</button>
+        </form>
+      </section>
+    </article>
+
+    <aside>
+      <h2>You may also like</h2>
+      <ul>
+        <li><a href="#">ProSound Earbuds</a></li>
+        <li><a href="#">USB-C Charging Cable</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 TechStore</p>
+  </footer>
+</body>
+</html>
